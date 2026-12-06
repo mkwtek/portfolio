@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Page not found | Matt Whitcomb</title>
+<!-- Custom "page not found" page (added 12/07/26). GitHub Pages shows a 404.html from the repo root
+     for any missing address. The same file is in the hub, portfolio and resume repos so all three
+     sites look the same when a link is broken. It can be shown at any address, so every link and
+     the font use full https://mkwtek.github.io/ paths. noindex keeps it out of Google. -->
+<meta name="robots" content="noindex" />
+<link rel="preload" href="https://mkwtek.github.io/assets/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin />
+<style>
+  /* Same self-hosted Roboto and colors as the hub page (mkwtek.github.io/index.html) */
+  @font-face {
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("https://mkwtek.github.io/assets/fonts/roboto-latin.woff2") format("woff2");
+  }
+  :root {
+    --font-family: "Roboto", sans-serif;
+    --bg-color: #fcfcfc;
+    --color-primary-accent: hsl(190, 70%, 30%);
+    --primary-shadow: #8b8eaf;
+    --transition: 0.3s;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: var(--font-family);
+    background-color: var(--bg-color);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+  }
+  main { max-width: 32rem; width: 100%; text-align: center; }
+  /* Small label above the heading */
+  .code {
+    color: #555;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+  h1 {
+    color: var(--color-primary-accent);
+    font-size: clamp(1.8rem, 5vw, 2.4rem);
+    font-weight: 900;
+    margin-bottom: 0.75rem;
+  }
+  p.tagline { color: #555; font-size: 1.05rem; margin-bottom: 2.5rem; }
+  .links { display: flex; flex-direction: column; gap: 1rem; }
+  /* Same card buttons as the hub page */
+  a.hub-link {
+    display: block;
+    background-color: #fff;
+    border: 2px solid var(--color-primary-accent);
+    border-radius: 11px;
+    box-shadow: 0 3px 10px var(--primary-shadow);
+    padding: 1.1rem 1.5rem;
+    text-decoration: none;
+    color: var(--color-primary-accent);
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: var(--transition);
+  }
+  a.hub-link:hover,
+  a.hub-link:focus-visible {
+    background-color: var(--color-primary-accent);
+    color: #fff;
+    outline: none;
+  }
+  /* Keyboard users still get a visible focus ring around the card */
+  a.hub-link:focus-visible { box-shadow: 0 0 0 3px #fcfcfc, 0 0 0 6px var(--color-primary-accent); }
+  @media (prefers-reduced-motion: reduce) { a.hub-link { transition: none; } }
+</style>
+</head>
+<body>
+  <main>
+    <p class="code">Error 404</p>
+    <h1>Page not found</h1>
+    <p class="tagline">That page doesn't exist or has moved. Try one of these instead.</p>
+    <div class="links">
+      <a class="hub-link" href="https://mkwtek.github.io/portfolio/">Portfolio</a>
+      <a class="hub-link" href="https://mkwtek.github.io/resume/">Resume</a>
+      <a class="hub-link" href="https://mkwtek.github.io/">Home</a>
+    </div>
+  </main>
+</body>
+</html>
