@@ -26,7 +26,7 @@
   <!-- CSS Styles. The ?v= number is a cache-buster: bump it (here AND on the      -->
   <!-- app.js tag near the bottom of this file) every time styles.css or app.js    -->
   <!-- changes, so browsers fetch the new file instead of serving a stale copy.    -->
-  <link rel="stylesheet" href="assets/css/styles.css?v=113" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=114" />
 
   <!-- Favicons -->
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
@@ -183,7 +183,58 @@
           </div>
         </div><!-- ./project-container project-card card -->
 
-        <!-- Card 2 -->
+        <!-- Card 2: accessibility case study, own site (full row, no screenshot or link) -->
+        <div class="project-container project-card card reveal case-study">
+          <h3 class="project-title">Case Study: Building Accessibility In From the Start</h3>
+          <p>
+            I designed and built the website for my own freelance practice. Two sites can look identical in a
+            screenshot and work very differently for the people using them. This one was built around the parts you
+            can't see.
+          </p>
+          <p>
+            <strong>How I use AI:</strong> AI speeds up my work dramatically, but it doesn't replace knowing how to
+            code. I review the code by hand and write it myself when needed. That judgment comes from agency work,
+            where I wrote the code by hand and used AI only occasionally, to help debug. It taught me to write clean,
+            readable, properly structured code, with comments the next developer can follow.
+          </p>
+          <p>
+            <strong>Why accessibility matters:</strong> About one in four U.S. adults has a disability. Buttons a
+            keyboard can't reach, unlabeled forms and faint text turn those visitors away.
+          </p>
+          <p>
+            <strong>How I work: test, find the real cause, fix it, prove it.</strong> I spent years diagnosing cars,
+            and a website audit is like a trouble code. It tells you where to start looking, not what to replace.
+          </p>
+          <p>
+            <strong>Example:</strong> WAVE flagged contrast errors that weren't real. The cause was a scroll fade-in
+            that briefly hid content. I didn't hide the effect from the tool. I changed it so content is never hidden,
+            then retested: 0 errors.
+          </p>
+
+          <h4 class="case-study-heading">What I built and tested</h4>
+          <ul class="how-built-list">
+            <li><strong>Any screen, any text size:</strong> layouts that re-flow, checked at four widths and at 200% and 400% zoom</li>
+            <li><strong>Keyboard:</strong> visible focus on every control, plus a Home link that appears on focus</li>
+            <li><strong>Touch:</strong> buttons and standalone links at least 44 by 44 pixels</li>
+            <li><strong>Motion:</strong> a Pause Animations button, and support for reduced-motion settings</li>
+            <li><strong>Speed:</strong> compressed images and minimal blocking code</li>
+            <li><strong>Search:</strong> semantic headings, clear metadata and no keyword stuffing</li>
+            <li><strong>No overlays:</strong> problems are fixed in the code, not covered by a widget</li>
+          </ul>
+
+          <h4 class="case-study-heading">Results (Lighthouse, October 2026)</h4>
+          <ul class="how-built-list">
+            <li><strong>Desktop:</strong> 100 in performance, accessibility, best practices and SEO</li>
+            <li><strong>Phone:</strong> 97 performance, 100 in the other three</li>
+            <li><strong>WAVE:</strong> 0 errors</li>
+          </ul>
+
+          <p>
+            Automated tools catch only about a third of accessibility problems. The rest is careful manual work.
+          </p>
+        </div><!-- ./project-container project-card card case-study -->
+
+        <!-- Card 3 -->
         <div class="project-container project-card card reveal">
           <img src="assets/images/pixel-t-rex.png" alt="Dino Game screenshot" width="375" height="360" loading="lazy" class="project-pic" />
           <h3 class="project-title">Dino Game</h3>
@@ -198,7 +249,7 @@
           </div>
         </div><!-- ./project-container project-card card -->
 
-        <!-- Card 3 -->
+        <!-- Card 4 -->
         <div class="project-container project-card card reveal">
           <img src="assets/images/quickQuiz.png" alt="Quiz App screenshot" width="522" height="387" loading="lazy" class="project-pic" />
           <h3 class="project-title">Quiz App</h3>
@@ -231,7 +282,7 @@
         <p class="projects-role-title">My role on every project</p>
         <ul class="projects-role-list">
           <li>ExpressionEngine development, control panel and user permissions setup</li>
-          <li>Hand-coded HTML and CSS, with JavaScript from established libraries and limited AI-assisted work</li>
+          <li>Hand-coded HTML and CSS, with JavaScript from established libraries and occasional AI help with debugging</li>
           <li>Design-to-build consulting: advising designers and clients on what works, platform limits and best practices</li>
           <li>Accessibility testing against WCAG guidelines</li>
           <li>Mobile testing and refinement at all breakpoints and screen widths</li>

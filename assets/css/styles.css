@@ -1589,7 +1589,8 @@ nav a:hover,
   }
 
   /* Client project: full row (its screenshot scales up with the card) */
-  #independent-projects .project-container:first-child {
+  #independent-projects .project-container:first-child,
+  #independent-projects .case-study {
     flex-basis: 100%;
   }
 }
@@ -1627,6 +1628,31 @@ nav a:hover,
   flex-direction: column;
   position: relative;
   z-index: 1; /* Ensure project cards don't compete */
+}
+
+/* Case study card: longer reading text, so it is left-aligned under a centered title */
+.case-study {
+  text-align: left;
+}
+
+.case-study .project-title {
+  margin-top: 0;
+  text-align: center;
+}
+
+.case-study p {
+  margin-bottom: 0.5rem;
+}
+
+.case-study p strong,
+.case-study-heading {
+  color: var(--color-primary-accent);
+}
+
+.case-study-heading {
+  margin: 0.75rem 0 0.5rem;
+  font-size: 1rem;
+  font-weight: var(--bold-font);
 }
 
 /* Button Group (holds one or two project-btn links at the bottom of a card) */
